@@ -1,0 +1,21 @@
+def caesar_cipher(text, shift):
+        
+        result=''
+        #split text into characters
+for char in text:
+        if char.isalpha():
+              offset = ord('a')
+              char_as_unicode = ord(char,lower()) - offset   
+              char_as_unicode += shift
+        #turn it back into a letter
+              shifted = (char_as_unicode + shift) % 26
+              shifted_char = chr(shifted + offset)
+              result += shifted_char
+else:
+            result += char
+return result
+            
+
+                                    
+                                    
+            
